@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: rules
-          image: hashicorp/http-echo:1.0
+          image: ghcr.io/whooois23/rules:initial
           args: ["-listen=:8095", "-text=rules v1"]
           ports:
             - containerPort: 8095
