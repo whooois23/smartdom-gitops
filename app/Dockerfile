@@ -1,2 +1,2 @@
-﻿# version 1.0.1
+﻿# version 2
 FROM hashicorp/http-echo:1.0
