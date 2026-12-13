@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: rules
-          image: ghcr.io/whooois23/rules:initial
+          image: ghcr.io/whooois23/rules:1f63c10d2c9c975e2e19d463db46d2c62a728e85
           args: ["-listen=:8095", "-text=rules v1"]
           ports:
             - containerPort: 8095
